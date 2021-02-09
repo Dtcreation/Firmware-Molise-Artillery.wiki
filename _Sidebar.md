@@ -13,5 +13,5 @@
 ## Configuration
 
 - [Setup Molise](#)
-- [Compil Molise from sources](#)
+- [Compil Molise from sources](https://github.com/Dtcreation/Firmware-Molise-Artillery/wiki/Compil-Molise-from-sources)
 - [3D printer adjustments and calibration](https://github.com/Dtcreation/Firmware-Molise-Artillery/wiki/3D-printer-adjustments-and-calibration)
