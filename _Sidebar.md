@@ -8,10 +8,8 @@
 ## Installation
 
 - [Install TFT Firmware](#)
-- Install Molise
-  - [Artillery X1](#)
-  - [Genius](#)
-
+- [Install Molise](#)
+ 
 ## Configuration
 
 - [Setup Molise](#)
